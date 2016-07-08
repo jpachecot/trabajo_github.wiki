@@ -1,7 +1,3 @@
-Welcome to the trabajo_github wiki!
-
-EXPOSICIÓN GITHUB
-
 Calificación:
 
     3 ptos Presentación Personal
